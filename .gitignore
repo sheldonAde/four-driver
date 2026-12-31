@@ -7,3 +7,15 @@ dist/
 .local/
 reports/runs/
 .DS_Store
+__pycache__/
+*.pyc
+art/decoded/
+*.bundle
+.env
+.env.local
+
+.runtime/
+*.sock
+release/
+reports/目标模式.md
+art/来源记录.md

@@ -47,3 +47,5 @@ if(dev) {
 }
 await server.listen(port,host)
 console.info('榕湾驾校 http://'+host+':'+port+'   '+(dev?'开发':'本地')+'版')
+
+export const shutdown=()=>server.gracefullyShutdown(true)

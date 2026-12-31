@@ -1,0 +1,108 @@
+Chrome 159.0.8154.113 {"mode":"all","width":1366,"height":768,"game":"http://127.0.0.1:4173","mistakes":true,"careful":false}
+home loaded 862 ms
+code loaded 534 ms
+首页、按码加入、退出、单人入口通过
+trial loaded 604 ms
+WebGL ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)
+Web Audio 输出 RMS · 给油、静音、恢复 0.038 0 0.061
+空挡轰油、观察、切岗保持、侧缘挡脚、右键抬脚横移、全松开通过 0.754 0.913
+连续拖动测试通过：打齿、退回空挡、斜拉受阻、循槽三挡 -0.064 0 3
+左臂握盘、外景、减速、坡起专项、调试、暂停继续通过 0.252 慢速倍率 0.464 声音 running
+seat2 loaded 761 ms
+seat4 loaded 760 ms
+seat3 loaded 795 ms
+seat1 loaded 835 ms
+WebGL ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)
+四个页面独占四席 {"slow":false,"solo":false,"phase":"lobby","code":"RW4JD3","round":1,"epoch":1,"seats":[{"role":2,"id":1,"online":true,"ready":false,"until":0},{"role":4,"id":2,"online":true,"ready":false,"until":0},{"role":3,"id":3,"online":true,"ready":false,"until":0},{"role":1,"id":4,"online":true,"ready":false,"until":0}]}
+fifth loaded 522 ms
+第五人无法进入
+四人准备发车，试驾控制不可用
+四路鼠标共同驱动 [[1,126,0.743,1,0.501,3193],[2,126,0.743,1,0.501,3193],[3,126,0.743,1,0.501,3193],[4,126,0.743,1,0.501,3193]]
+刷新断连、暂停、原座重连、三人确认仍暂停、四人恢复 127 200
+crew power {"tick":54,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":0,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":0,"collisions":0,"stalls":0,"resets":0,"rollback":0,"shifts":0}}
+crew stall {"tick":57,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":0,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":0,"collisions":0,"stalls":0,"resets":0,"rollback":0,"shifts":0}}
+crew restart {"tick":264,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":1,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":2983,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":1}}
+crew accelerate {"tick":267,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":1,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":3033,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":1}}
+crew accelerate {"tick":435,"s":0.05,"x":0,"heading":0,"v":0.698,"stage":1,"gear":1,"rpm":1403,"gas":0.65,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":5833,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":1}}
+crew bend {"tick":681,"s":14.431,"x":0,"heading":0,"v":5.533,"stage":1,"gear":1,"rpm":5217,"gas":0.647,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":9933,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":1}}
+crew bend {"tick":985,"s":43.789,"x":0,"heading":0,"v":6.403,"stage":1,"gear":2,"rpm":3609,"gas":0.342,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":15000,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew bend {"tick":1287,"s":77.772,"x":0.026,"heading":0.018,"v":7.033,"stage":1,"gear":2,"rpm":3949,"gas":0.343,"clutch":0,"brake":0,"hand":0,"wheel":0.06,"stats":{"ms":20033,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew bend {"tick":1591,"s":112.704,"x":9.886,"heading":0.336,"v":7.368,"stage":1,"gear":2,"rpm":4130,"gas":0.343,"clutch":0,"brake":0,"hand":0,"wheel":-0.089,"stats":{"ms":25100,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew bend {"tick":1894,"s":149.584,"x":8.627,"heading":-0.312,"v":7.538,"stage":1,"gear":2,"rpm":4222,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":-0.051,"stats":{"ms":30150,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew bend {"tick":2197,"s":185.278,"x":-5.271,"heading":-0.362,"v":7.625,"stage":1,"gear":2,"rpm":4269,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":0.029,"stats":{"ms":35200,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew bend {"tick":2500,"s":222.887,"x":-12.235,"heading":0.132,"v":7.668,"stage":1,"gear":2,"rpm":4292,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":0.17,"stats":{"ms":40250,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew bend {"tick":2802,"s":259.581,"x":-0.427,"heading":0.162,"v":7.69,"stage":1,"gear":2,"rpm":4304,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":-0.154,"stats":{"ms":45283,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew bend {"tick":2838,"s":264.164,"x":0.097,"heading":0.072,"v":7.691,"stage":2,"gear":2,"rpm":4305,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":-0.117,"stats":{"ms":45883,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew hillApproach {"tick":2949,"s":278.389,"x":0.174,"heading":-0.021,"v":7.696,"stage":2,"gear":2,"rpm":4307,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":47733,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew hillBraking {"tick":3198,"s":312.403,"x":-0.521,"heading":-0.02,"v":7.913,"stage":2,"gear":2,"rpm":4583,"gas":0.647,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":51883,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew hillStop {"tick":3315,"s":325.38,"x":-0.786,"heading":-0.02,"v":5.353,"stage":2,"gear":2,"rpm":2959,"gas":0,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":53833,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew hillStop {"tick":3415,"s":327.478,"x":-0.829,"heading":-0.02,"v":0,"stage":3,"gear":2,"rpm":420,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":55500,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+crew roll {"tick":3534,"s":327.478,"x":-0.829,"heading":-0.02,"v":0,"stage":3,"gear":1,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":57483,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":3}}
+crew hillLaunch {"tick":3652,"s":326.819,"x":-0.816,"heading":-0.02,"v":-1.145,"stage":3,"gear":1,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":0,"wheel":0,"stats":{"ms":59450,"collisions":0,"stalls":1,"resets":0,"rollback":0.658447265625,"shifts":3}}
+crew over {"tick":3709,"s":325.989,"x":-0.799,"heading":-0.02,"v":0,"stage":3,"gear":1,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":60400,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew over {"tick":4011,"s":333.414,"x":-0.95,"heading":-0.02,"v":3.701,"stage":3,"gear":1,"rpm":3650,"gas":0.702,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":65433,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew over {"tick":4312,"s":357.864,"x":-0.109,"heading":0.071,"v":5.476,"stage":3,"gear":1,"rpm":5228,"gas":0.71,"clutch":0,"brake":0,"hand":0,"wheel":-0.071,"stats":{"ms":70450,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew over {"tick":4476,"s":373.038,"x":0.08,"heading":-0.014,"v":5.739,"stage":4,"gear":1,"rpm":5363,"gas":0.708,"clutch":0,"brake":0,"hand":0,"wheel":0.001,"stats":{"ms":73183,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew over {"tick":4780,"s":402.641,"x":0,"heading":0.001,"v":6.047,"stage":4,"gear":1,"rpm":5522,"gas":0.709,"clutch":0,"brake":0,"hand":0,"wheel":-0.001,"stats":{"ms":78250,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew over {"tick":5082,"s":433.16,"x":-0.001,"heading":0,"v":6.064,"stage":4,"gear":1,"rpm":5532,"gas":0.71,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":83283,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew over {"tick":5385,"s":463.789,"x":0,"heading":0,"v":6.064,"stage":4,"gear":1,"rpm":5532,"gas":0.71,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":88333,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew gateBraking {"tick":5430,"s":468.337,"x":-0.001,"heading":0,"v":6.064,"stage":4,"gear":1,"rpm":5532,"gas":0.71,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":89083,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew gateBraking {"tick":5731,"s":492.942,"x":-0.002,"heading":0,"v":3.741,"stage":4,"gear":1,"rpm":3438,"gas":0,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":94100,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew gateStop {"tick":5775,"s":495.583,"x":-0.002,"heading":0,"v":3.473,"stage":4,"gear":1,"rpm":3193,"gas":0,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":94833,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew open {"tick":5992,"s":496.993,"x":-0.002,"heading":0,"v":0,"stage":4,"gear":0,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":98450,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew open {"tick":6015,"s":496.993,"x":-0.002,"heading":0,"v":0,"stage":5,"gear":0,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":98833,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":3}}
+crew park {"tick":6124,"s":496.993,"x":-0.002,"heading":0,"v":0,"stage":5,"gear":1,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":100650,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":4}}
+crew park {"tick":6426,"s":505.385,"x":-0.001,"heading":0,"v":3.843,"stage":5,"gear":1,"rpm":3659,"gas":0.469,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":105683,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":4}}
+crew park {"tick":6727,"s":530.894,"x":1.232,"heading":0.135,"v":5.679,"stage":5,"gear":1,"rpm":5288,"gas":0.477,"clutch":0,"brake":0,"hand":0,"wheel":0.027,"stats":{"ms":110700,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":4}}
+crew parkBraking {"tick":6924,"s":549.426,"x":3.346,"heading":0.042,"v":5.685,"stage":5,"gear":1,"rpm":5293,"gas":0.477,"clutch":0,"brake":0,"hand":0,"wheel":-0.065,"stats":{"ms":113983,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":4}}
+crew finish {"tick":7048,"s":560.069,"x":3.64,"heading":0.026,"v":4.587,"stage":5,"gear":1,"rpm":4213,"gas":0,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":116050,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":4}}
+通关 crew {"tick":7214,"s":562.347,"x":3.699,"heading":0.026,"v":0,"stage":5,"gear":0,"rpm":958,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":118817,"collisions":0,"stalls":1,"resets":0,"rollback":1.489013671875,"shifts":4}}
+再来一局 2 {"tick":7244,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":0,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":0,"collisions":0,"stalls":0,"resets":0,"rollback":0,"shifts":0}}
+crew {"fpsSamples":218,"fpsMin":30,"fpsMean":38.817,"fpsMax":60,"callsMean":131.697,"trianglesMean":250531.482} gestures 1055 audioEvents ["tap","ignite","shoe","grip","gear","lug","stall","handOff","rattle","handOn","beep","bump","horn","gate"]
+1s samples after warmup 114 min mean max by page [[30,38.825,60],[30,59.325,60],[30,54.456,60],[60,60,60]]
+trial loaded 635 ms
+WebGL ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)
+solo power {"tick":88,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":0,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":0,"collisions":0,"stalls":0,"resets":0,"rollback":0,"shifts":0}}
+solo stall {"tick":90,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":0,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":0,"collisions":0,"stalls":0,"resets":0,"rollback":0,"shifts":0}}
+solo restart {"tick":291,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":1,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":2867,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":1}}
+solo accelerate {"tick":294,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":1,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":2917,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":1}}
+solo accelerate {"tick":462,"s":0.064,"x":0,"heading":0,"v":0.791,"stage":1,"gear":1,"rpm":1544,"gas":0.648,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":5717,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":1}}
+solo bend {"tick":705,"s":14.55,"x":0,"heading":0,"v":5.553,"stage":1,"gear":1,"rpm":5231,"gas":0.647,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":9767,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":1}}
+solo bend {"tick":1006,"s":43.622,"x":0,"heading":0,"v":6.392,"stage":1,"gear":2,"rpm":3603,"gas":0.342,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":14783,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo bend {"tick":1309,"s":77.68,"x":0.027,"heading":0.017,"v":7.029,"stage":1,"gear":2,"rpm":3947,"gas":0.343,"clutch":0,"brake":0,"hand":0,"wheel":0.057,"stats":{"ms":19833,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo bend {"tick":1611,"s":112.37,"x":9.769,"heading":0.341,"v":7.364,"stage":1,"gear":2,"rpm":4128,"gas":0.343,"clutch":0,"brake":0,"hand":0,"wheel":-0.085,"stats":{"ms":24867,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo bend {"tick":1914,"s":149.233,"x":8.741,"heading":-0.309,"v":7.536,"stage":1,"gear":2,"rpm":4221,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":-0.052,"stats":{"ms":29917,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo bend {"tick":2218,"s":185.045,"x":-5.181,"heading":-0.363,"v":7.624,"stage":1,"gear":2,"rpm":4268,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":0.029,"stats":{"ms":34983,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo bend {"tick":2520,"s":222.511,"x":-12.281,"heading":0.123,"v":7.668,"stage":1,"gear":2,"rpm":4292,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":0.171,"stats":{"ms":40017,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo bend {"tick":2821,"s":259.079,"x":-0.511,"heading":0.173,"v":7.689,"stage":1,"gear":2,"rpm":4303,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":-0.156,"stats":{"ms":45033,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo bend {"tick":2860,"s":264.04,"x":0.087,"heading":0.075,"v":7.691,"stage":2,"gear":2,"rpm":4304,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":-0.117,"stats":{"ms":45683,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo hillApproach {"tick":2973,"s":278.52,"x":0.173,"heading":-0.021,"v":7.696,"stage":2,"gear":2,"rpm":4307,"gas":0.344,"clutch":0,"brake":0,"hand":0,"wheel":0.001,"stats":{"ms":47567,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo hillBraking {"tick":3223,"s":312.669,"x":-0.525,"heading":-0.02,"v":7.901,"stage":2,"gear":2,"rpm":4565,"gas":0.512,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":51733,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo hillStop {"tick":3339,"s":325.438,"x":-0.787,"heading":-0.02,"v":5.315,"stage":2,"gear":2,"rpm":2938,"gas":0,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":53667,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo hillStop {"tick":3439,"s":327.575,"x":-0.83,"heading":-0.02,"v":0,"stage":3,"gear":2,"rpm":420,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":55333,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":2}}
+solo roll {"tick":3556,"s":327.575,"x":-0.83,"heading":-0.02,"v":0,"stage":3,"gear":1,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":57283,"collisions":0,"stalls":1,"resets":0,"rollback":0,"shifts":3}}
+solo hillLaunch {"tick":3667,"s":326.916,"x":-0.817,"heading":-0.02,"v":-1.145,"stage":3,"gear":1,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":0,"wheel":0,"stats":{"ms":59133,"collisions":0,"stalls":1,"resets":0,"rollback":0.658447265625,"shifts":3}}
+solo over {"tick":3720,"s":326.208,"x":-0.802,"heading":-0.02,"v":0,"stage":3,"gear":1,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":60017,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo over {"tick":4023,"s":333.722,"x":-0.956,"heading":-0.02,"v":3.718,"stage":3,"gear":1,"rpm":3666,"gas":0.702,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":65067,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo over {"tick":4326,"s":358.4,"x":-0.08,"heading":0.066,"v":5.477,"stage":3,"gear":1,"rpm":5229,"gas":0.71,"clutch":0,"brake":0,"hand":0,"wheel":-0.07,"stats":{"ms":70117,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo over {"tick":4485,"s":373.122,"x":0.081,"heading":-0.013,"v":5.741,"stage":4,"gear":1,"rpm":5364,"gas":0.708,"clutch":0,"brake":0,"hand":0,"wheel":0.001,"stats":{"ms":72767,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo over {"tick":4786,"s":402.428,"x":0,"heading":0.001,"v":6.046,"stage":4,"gear":1,"rpm":5521,"gas":0.709,"clutch":0,"brake":0,"hand":0,"wheel":-0.001,"stats":{"ms":77783,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo over {"tick":5089,"s":433.047,"x":0,"heading":0,"v":6.064,"stage":4,"gear":1,"rpm":5532,"gas":0.71,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":82833,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo over {"tick":5391,"s":463.575,"x":0,"heading":0,"v":6.064,"stage":4,"gear":1,"rpm":5532,"gas":0.71,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":87867,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo gateBraking {"tick":5439,"s":468.427,"x":0,"heading":0,"v":6.064,"stage":4,"gear":1,"rpm":5531,"gas":0.661,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":88667,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo gateBraking {"tick":5742,"s":493.09,"x":0.001,"heading":0,"v":3.719,"stage":4,"gear":1,"rpm":3418,"gas":0,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":93717,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo gateStop {"tick":5787,"s":495.773,"x":0.001,"heading":0,"v":3.447,"stage":4,"gear":1,"rpm":3169,"gas":0,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":94467,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo open {"tick":6006,"s":497.161,"x":0.001,"heading":0,"v":0,"stage":4,"gear":0,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":98117,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo open {"tick":6027,"s":497.161,"x":0.001,"heading":0,"v":0,"stage":5,"gear":0,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":98467,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":3}}
+solo park {"tick":6141,"s":497.161,"x":0.001,"heading":0,"v":0,"stage":5,"gear":1,"rpm":960,"gas":0,"clutch":1,"brake":0,"hand":1,"wheel":0,"stats":{"ms":100367,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":4}}
+solo park {"tick":6442,"s":505.372,"x":0,"heading":0,"v":3.815,"stage":5,"gear":1,"rpm":3633,"gas":0.469,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":105383,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":4}}
+solo park {"tick":6744,"s":530.902,"x":1.233,"heading":0.135,"v":5.678,"stage":5,"gear":1,"rpm":5288,"gas":0.477,"clutch":0,"brake":0,"hand":0,"wheel":0.027,"stats":{"ms":110417,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":4}}
+solo parkBraking {"tick":6942,"s":549.528,"x":3.35,"heading":0.041,"v":5.685,"stage":5,"gear":1,"rpm":5293,"gas":0.477,"clutch":0,"brake":0,"hand":0,"wheel":-0.065,"stats":{"ms":113717,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":4}}
+solo finish {"tick":7065,"s":560.04,"x":3.623,"heading":0.024,"v":4.571,"stage":5,"gear":1,"rpm":4198,"gas":0,"clutch":0,"brake":0,"hand":0,"wheel":0,"stats":{"ms":115767,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":4}}
+通关 solo {"tick":7237,"s":562.224,"x":3.676,"heading":0.024,"v":0,"stage":5,"gear":0,"rpm":959,"gas":0,"clutch":1,"brake":0,"hand":0.833,"wheel":0,"stats":{"ms":118633,"collisions":0,"stalls":1,"resets":0,"rollback":1.366943359375,"shifts":4}}
+再来一局 2 {"tick":7269,"s":0,"x":0,"heading":0,"v":0,"stage":0,"gear":0,"rpm":0,"gas":0,"clutch":0,"brake":0,"hand":1,"wheel":0,"stats":{"ms":0,"collisions":0,"stalls":0,"resets":0,"rollback":0,"shifts":0}}
+solo {"fpsSamples":217,"fpsMin":60,"fpsMean":60,"fpsMax":60,"callsMean":127.502,"trianglesMean":240833.664} gestures 1030 audioEvents ["ignite","shoe","grip","gear","lug","stall","handOff","rattle","handOn","beep","bump","horn","gate"]
+1s samples after warmup 114 min mean max by page [[60,60,60]]
+PASS
+Warnings 0
+Errors 0

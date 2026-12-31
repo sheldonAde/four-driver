@@ -4,6 +4,7 @@ import { resolve } from 'node:path'
 export default defineConfig({
   root: 'client',
   publicDir: 'public',
+  optimizeDeps:{include:['three','three/examples/jsm/loaders/GLTFLoader.js','three/examples/jsm/utils/BufferGeometryUtils.js','colyseus.js']},
   server: { host: '127.0.0.1', fs: { allow: [process.cwd()] }, hmr: false },
   build: {
     outDir: resolve('dist/web'),

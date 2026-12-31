@@ -1,0 +1,5 @@
+Chrome 159.0.8154.113 {"mode":"focus","width":1600,"height":900,"game":"http://127.0.0.1:4173","mistakes":true,"careful":false}
+失焦释放全部试驾目标 {"focus":true,"gas":1,"clutch":1,"held":true,"phase":"driving"} {"focus":false,"gas":0,"clutch":0,"held":false,"phase":"driving"}
+PASS
+Warnings 0
+Errors 0

@@ -1,50 +1,497 @@
 {
-  "version": "1.0",
-  "name": "Rongwan - driver rig",
-  "scene": {
-    "unit_system": "metric",
-    "unit_scale": 1.0,
-    "frame_start": 1,
-    "frame_end": 250,
-    "frame_current": 1,
-    "fps": 24
+  "cameras": [
+    {
+      "clip_end": 1000.0,
+      "clip_start": 0.1,
+      "dof_aperture": 2.8,
+      "dof_enabled": false,
+      "dof_focus_distance": 10.0,
+      "focal_length": 19.1,
+      "id": 0,
+      "is_active": true,
+      "location": [
+        -0.265,
+        -0.38,
+        1.26
+      ],
+      "name": "Camera",
+      "rotation": [
+        78.0,
+        0.0,
+        0.0
+      ],
+      "sensor_width": 36.0,
+      "type": "PERSP"
+    }
+  ],
+  "collections": [
+    {
+      "id": 0,
+      "name": "Collection",
+      "objects": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "visible": true
+    }
+  ],
+  "lights": [
+    {
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "id": 0,
+      "location": [
+        -1.0,
+        -1.0,
+        2.65
+      ],
+      "name": "Area",
+      "power": 105.0,
+      "rotation": [
+        27.0,
+        0.0,
+        -32.0
+      ],
+      "shape": "RECTANGLE",
+      "size": 1.0,
+      "size_y": 1.0,
+      "type": "AREA"
+    },
+    {
+      "angle": 0.00918,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "id": 1,
+      "location": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "name": "Sun",
+      "power": 3.0,
+      "rotation": [
+        21.0,
+        -41.0,
+        20.0
+      ],
+      "type": "SUN"
+    }
+  ],
+  "materials": [
+    {
+      "alpha": 1.0,
+      "color": [
+        0.04,
+        0.054,
+        0.09,
+        1.0
+      ],
+      "emission_color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "emission_strength": 0.0,
+      "id": 0,
+      "metallic": 0.0,
+      "name": "Vinyl",
+      "roughness": 0.5,
+      "specular": 0.5,
+      "type": "principled",
+      "use_backface_culling": false
+    },
+    {
+      "alpha": 1.0,
+      "color": [
+        0.81,
+        0.55,
+        0.25,
+        1.0
+      ],
+      "emission_color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "emission_strength": 0.0,
+      "id": 1,
+      "metallic": 0.0,
+      "name": "Cream",
+      "roughness": 0.5,
+      "specular": 0.5,
+      "type": "principled",
+      "use_backface_culling": false
+    },
+    {
+      "alpha": 1.0,
+      "color": [
+        1.0,
+        0.56,
+        0.02,
+        1.0
+      ],
+      "emission_color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "emission_strength": 0.0,
+      "id": 2,
+      "metallic": 0.0,
+      "name": "Tape",
+      "roughness": 0.5,
+      "specular": 0.5,
+      "type": "principled",
+      "use_backface_culling": false
+    },
+    {
+      "alpha": 1.0,
+      "color": [
+        0.11,
+        0.27,
+        0.36,
+        1.0
+      ],
+      "emission_color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "emission_strength": 0.0,
+      "id": 3,
+      "metallic": 0.0,
+      "name": "Mirror",
+      "roughness": 0.5,
+      "specular": 0.5,
+      "type": "principled",
+      "use_backface_culling": false
+    }
+  ],
+  "metadata": {
+    "created": "2026-12-31T17:10:37.522085",
+    "modified": "2026-12-31T17:24:25.842411",
+    "software": "blender-cli 1.0"
   },
+  "name": "Rongwan - driver rig",
+  "objects": [
+    {
+      "id": 0,
+      "keyframes": [],
+      "location": [
+        0.0,
+        0.55,
+        0.944
+      ],
+      "material": 0,
+      "mesh_params": {
+        "size": 2.0
+      },
+      "mesh_type": "cube",
+      "modifiers": [],
+      "name": "Dash",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.91,
+        0.18,
+        0.102
+      ],
+      "type": "MESH",
+      "visible": true
+    },
+    {
+      "id": 1,
+      "keyframes": [],
+      "location": [
+        0.0,
+        0.57,
+        0.764
+      ],
+      "material": 1,
+      "mesh_params": {
+        "size": 2.0
+      },
+      "mesh_type": "cube",
+      "modifiers": [],
+      "name": "Lower",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.89,
+        0.17,
+        0.1
+      ],
+      "type": "MESH",
+      "visible": true
+    },
+    {
+      "id": 2,
+      "keyframes": [],
+      "location": [
+        -0.385,
+        0.135,
+        0.985
+      ],
+      "material": 0,
+      "mesh_params": {
+        "major_radius": 1.0,
+        "major_segments": 48,
+        "minor_radius": 0.093,
+        "minor_segments": 12
+      },
+      "mesh_type": "torus",
+      "modifiers": [],
+      "name": "Wheel",
+      "parent": null,
+      "rotation": [
+        70.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.19,
+        0.19,
+        0.19
+      ],
+      "type": "MESH",
+      "visible": true
+    },
+    {
+      "id": 3,
+      "keyframes": [],
+      "location": [
+        -0.385,
+        0.135,
+        0.985
+      ],
+      "material": 0,
+      "mesh_params": {
+        "depth": 2.0,
+        "radius": 1.0,
+        "vertices": 32
+      },
+      "mesh_type": "cylinder",
+      "modifiers": [],
+      "name": "Hub",
+      "parent": null,
+      "rotation": [
+        70.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.025
+      ],
+      "type": "MESH",
+      "visible": true
+    },
+    {
+      "id": 4,
+      "keyframes": [],
+      "location": [
+        -0.385,
+        0.202,
+        1.164
+      ],
+      "material": 2,
+      "mesh_params": {
+        "size": 2.0
+      },
+      "mesh_type": "cube",
+      "modifiers": [],
+      "name": "Centre",
+      "parent": null,
+      "rotation": [
+        -20.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.014,
+        0.023,
+        0.021
+      ],
+      "type": "MESH",
+      "visible": true
+    },
+    {
+      "id": 5,
+      "keyframes": [],
+      "location": [
+        0.008,
+        0.202,
+        0.893
+      ],
+      "material": 0,
+      "mesh_params": {
+        "radius": 1.0,
+        "rings": 16,
+        "segments": 32
+      },
+      "mesh_type": "sphere",
+      "modifiers": [],
+      "name": "Shift",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.042,
+        0.042,
+        0.044
+      ],
+      "type": "MESH",
+      "visible": true
+    },
+    {
+      "id": 6,
+      "keyframes": [],
+      "location": [
+        0.008,
+        0.202,
+        0.745
+      ],
+      "material": 1,
+      "mesh_params": {
+        "depth": 2.0,
+        "radius": 1.0,
+        "vertices": 32
+      },
+      "mesh_type": "cylinder",
+      "modifiers": [],
+      "name": "ShiftShaft",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.012,
+        0.012,
+        0.13
+      ],
+      "type": "MESH",
+      "visible": true
+    },
+    {
+      "id": 7,
+      "keyframes": [],
+      "location": [
+        0.246,
+        0.11,
+        0.829
+      ],
+      "material": 0,
+      "mesh_params": {
+        "depth": 2.0,
+        "radius": 1.0,
+        "vertices": 32
+      },
+      "mesh_type": "cylinder",
+      "modifiers": [],
+      "name": "Handbrake",
+      "parent": null,
+      "rotation": [
+        -63.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.019,
+        0.019,
+        0.12
+      ],
+      "type": "MESH",
+      "visible": true
+    },
+    {
+      "id": 8,
+      "keyframes": [],
+      "location": [
+        0.0,
+        0.31,
+        1.382
+      ],
+      "material": 3,
+      "mesh_params": {
+        "size": 2.0
+      },
+      "mesh_type": "cube",
+      "modifiers": [],
+      "name": "Mirror",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.127,
+        0.018,
+        0.032
+      ],
+      "type": "MESH",
+      "visible": true
+    }
+  ],
   "render": {
     "engine": "EEVEE",
-    "resolution_x": 1280,
-    "resolution_y": 720,
-    "resolution_percentage": 100,
-    "samples": 16,
-    "use_denoising": true,
     "film_transparent": false,
     "output_format": "PNG",
-    "output_path": "./render/"
+    "output_path": "./render/",
+    "resolution_percentage": 100,
+    "resolution_x": 1280,
+    "resolution_y": 720,
+    "samples": 16,
+    "use_denoising": true
   },
+  "scene": {
+    "fps": 24,
+    "frame_current": 1,
+    "frame_end": 250,
+    "frame_start": 1,
+    "unit_scale": 1.0,
+    "unit_system": "metric"
+  },
+  "version": "1.0",
   "world": {
     "background_color": [
       0.05,
       0.05,
       0.05
     ],
-    "use_hdri": false,
     "hdri_path": null,
-    "hdri_strength": 1.0
-  },
-  "objects": [],
-  "materials": [],
-  "cameras": [],
-  "lights": [],
-  "collections": [
-    {
-      "id": 0,
-      "name": "Collection",
-      "objects": [],
-      "visible": true
-    }
-  ],
-  "metadata": {
-    "created": "2026-12-31T17:10:37.522085",
-    "modified": "2026-12-31T17:10:37.522121",
-    "software": "blender-cli 1.0"
+    "hdri_strength": 1.0,
+    "use_hdri": false
   }
 }

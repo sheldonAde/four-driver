@@ -1,46 +1,42 @@
+import type { BodyState, Goal } from './rig'
+
 export type Role = 1|2|3|4
 export type Gear = -1|0|1|2|3
 export type Phase = 'lobby'|'driving'|'paused'|'result'
 export type Stage = 0|1|2|3|4|5
 export const roles = [
-  {id:1, name:'油门', desc:'点火、稳住转速', color:'#ffb329', keys:'W 油门　I 点火　Shift 细调'},
-  {id:2, name:'刹车', desc:'制动、控制离合', color:'#ff765d', keys:'S 刹车　空格 离合　Shift 慢放'},
-  {id:3, name:'方向盘', desc:'绕锥桶、鸣笛', color:'#54d6bb', keys:'A / D 转向　H 鸣笛'},
-  {id:4, name:'挂挡', desc:'选挡、收放手刹', color:'#90bafe', keys:'拖动挡把　1 / 2 / 3 / N / R 切挡　B 手刹'}
+  {id:1, name:'右腿', tool:'油门', desc:'稳住脚跟，控制转速', color:'#ffba35', keys:'前推给油　左键支跟　右键收脚'},
+  {id:2, name:'左腿', tool:'离合 / 刹车', desc:'抬脚换踏板，找半联动', color:'#52e2bd', keys:'前推踩下　左键微调　右键抬脚横移'},
+  {id:3, name:'左臂', tool:'方向盘', desc:'抓轮缘转向，按盘心鸣笛', color:'#72c7ff', keys:'左键抓轮缘　右键压盘心鸣笛'},
+  {id:4, name:'右臂', tool:'挡把 / 手刹', desc:'点火、挂挡和手刹接力', color:'#ff8b68', keys:'左键抓握 / 点火　右键解锁下压手刹'}
 ] as const
 export const gearName = (g:number) => g<0?'R':g===0?'N':String(g)
 export const gearLabel = (g:number) => ['倒挡','空挡','一挡','二挡','三挡'][g+1]
-export const gearSlot = (g:number) => g===0?[0,0]:[g===1||g===2?-1:1,g===1||g===3?-1:1]
+export const gearSlot = (g:number) => g===0?[0,0]:[g===1||g===2?-1:1,g===1||g===3?1:-1]
 export const clockText = (ms:number) => [Math.floor(ms/60000), Math.floor(ms/1000)%60].map(n=>(''+n).padStart(2,'0')).join(':')
-export interface Pedals {
-  gas:boolean, brake:boolean, clutch:boolean, left:boolean, right:boolean, fine:boolean, slow:boolean
+export type Command='reset'|'hill'|'pause'|'release'|'slow'|'retract'
+export type Action={seq:number,kind:Command,role?:Role,epoch:number}
+export type Input={seq:number,role:Role,goal:Goal,epoch:number}
+export type Seat={id:number,role:Role|0,ready:boolean,online:boolean,until:number}
+export type Lobby={solo:boolean,phase:Phase,seats:Seat[],code:string,epoch:number,round:number,slow:boolean}
+export type Notice='ignite'|'stall'|'lug'|'needClutch'|'speed'|'handOn'|'handOff'|'grind'|
+  'gear'|'horn'|'beep'|'cone'|'hit'|'reset'|'hill'|'second'|'miss'|'bite'|'barrier'|
+  'gate'|'crest'|'park'|'rollback'|'pass'|'start'|'unsafe'|'step'|'slip'|'running'|
+  'rattle'|'wall'|'wheelSlip'|'bump'|'shoe'|'grip'|'pawl'|'release'|'gearOne'
+export type Cue={type:Notice,n:number,at:number}
+export type Stats={ms:number,stalls:number,rollback:number,collisions:number,resets:number,shifts:number}
+export type Car={
+  s:number,x:number,yaw:number,v:number,steer:number,gas:number,brake:number,clutch:number,
+  rpm:number,engine:boolean,gear:Gear,hand:boolean,bite:number,load:number,
+  start:number,lug:number,acc:number,spin:number,sliding:number,grace:number
 }
-export const emptyPedals = ():Pedals=>({gas:false,brake:false,clutch:false,left:false,right:false,fine:false,slow:false})
-export const owners:Record<keyof Pedals,Role>={gas:1, fine:1, brake:2, clutch:2, slow:2, left:3, right:3}
-export const actionRoles = {ignite:1,horn:3,gear:4,hand:4} as const
-export type Control = keyof typeof actionRoles
-export type Command = Control|'reset'|'hill'|'pause'
-export type Action = {seq:number, kind:Command, gear?:Gear, epoch:number}
-export type Input = {seq:number, held:Partial<Pedals>, epoch:number}
-export type Seat = {id:number,role:Role|0,ready:boolean,online:boolean,until:number}
-export type Lobby = {solo:boolean, phase:Phase, seats:Seat[], code:string, epoch:number, round:number}
-export type Notice = 'ignite'|'stall'|'lug'|'needClutch'|'speed'|'handBusy'|'handOn'|'handOff'|'grind'|
-  'clash'|'gear'|'horn'|'beep'|'cone'|'hit'|'reset'|'hill'|'second'|'miss'|'bite'|'barrier'|
-  'gate'|'crest'|'park'|'rollback'|'pass'|'start'|'unsafe'|'step'|'gearOne'|'slip'|'running'
-export type Cue = {type:Notice,n:number,at:number}
-export type Stats = {ms:number,stalls:number,rollback:number,collisions:number,resets:number,shifts:number}
-export type Car = {
-  s:number,x:number,yaw:number,v:number,steer:number,gas:number,brake:number,clutch:number,foot:number,
-  rpm:number,engine:boolean,gear:Gear,hand:boolean,reach:number,conflict:boolean,bite:number,load:number,
-  start:number,lug:number,acc:number,spin:number,sliding:number
-}
-export type Exam = {
+export type Exam={
   stage:Stage,second:boolean,first:boolean,hold:number,gate:number,gateOpen:boolean,
   rollback:number,done:boolean,practice:boolean,cp:number,elapsed:number
 }
-export type Knock = [number,number,number,number,number,number,number,number]
-export type Frame = {
-  tick:number,epoch:number,car:Car,exam:Exam,stats:Stats,cones:Knock[],cues:Cue[]
+export type Knock=[number,number,number,number,number,number,number,number]
+export type Frame={
+  tick:number,epoch:number,car:Car,exam:Exam,stats:Stats,body:BodyState,cones:Knock[],cues:Cue[]
 }
 export const rating = (t:Stats) => Math.max(0,100-t.stalls*5-t.collisions*3-Math.ceil(t.rollback*2)*2-t.resets*5)
 export function comment(t:Stats) {

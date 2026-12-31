@@ -1,36 +1,68 @@
-import * as THREE from 'three'
-import { Client } from 'colyseus.js'
-import { roles, type Lobby } from '../shared/protocol'
-import { center, height } from '../shared/track'
+import { EngineSound } from './sound'
+import { Shell } from './ui/shell'
+import { Connection } from './network'
+import { Controls } from './controls'
+import { View,type Shot } from './scene/view'
+import { W,H } from './surface'
 
-const scene=new THREE.Scene()
-scene.background=new THREE.Color('#214b62')
-const view=new THREE.PerspectiveCamera(52,innerWidth/innerHeight,.1,1200)
-view.position.set(-36,42,42)
-view.lookAt(0,0,-90)
-const renderer=new THREE.WebGLRenderer({antialias:true})
-renderer.setSize(innerWidth,innerHeight)
-document.body.append(renderer.domElement)
-for(const side of [-5,5]){
-  const points=Array.from({length:570},(_,s)=>new THREE.Vector3(center(s)+side,height(s),-s))
-  scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),new THREE.LineBasicMaterial({color:0xffc832})))
+const desk=document.querySelector<HTMLElement>('#desk')!
+const progress=document.querySelector('progress')!
+const msg=document.querySelector('#message')!
+const loader=document.querySelector<HTMLElement>('#loading')!
+const sounds=new EngineSound()
+const link=new Connection()
+const controls=new Controls(desk,link)
+const path=location.pathname.split('/').filter(Boolean)
+const trial=path[0]==='solo', lobby=path[0]==='room'
+const testing=new URLSearchParams(location.search).has('test')
+let view:View,ui:Shell
+const resize=()=>{
+  desk.style.setProperty('--zoom',String(Math.min(innerWidth/W,innerHeight/H)))
+  view?.resize()
 }
-renderer.render(scene,view)
-const link=new Client(location.origin.replace('http','ws'))
-const status=document.querySelector('#status')!
-const actions=document.querySelector('#actions')!
-const code=location.pathname.split('/')[2]||'RW0426'
-const solo=location.pathname==='/solo'
-const room=solo?await link.create('trial'):await link.joinById((await (await fetch('/api/rooms/'+code,{method:'POST'})).json()).id)
-room.onMessage('lobby',(l:Lobby)=>{
-  status.textContent=solo?'单人试驾':'私人房间 '+l.code+' · '+l.seats.length+' / 4'
-  actions.replaceChildren()
-  if (!solo) for(const role of roles){
-    const button=document.createElement('button')
-    button.textContent=role.name
-    button.disabled=l.seats.some(s=>s.role===role.id)
-    button.onclick=()=>room.send('seat',role.id)
-    actions.appendChild(button)
+function step(n:number,s:string){progress.value=n;msg.textContent=s}
+const shot=():Shot=>link.lobby?.phase??'home'
+let frames=0,last=0,fps=0,render=0
+function draw(t:number){
+  const frame=link.sample(t)
+  view.draw(frame,shot(),t,controls.external,controls.role<=2)
+  ui.draw(frame,t,fps)
+  sounds.update(frame,link.driving,t)
+  frames++
+  if(t-last>=1000){fps=Math.round(frames*1000/(t-last));frames=0;last=t}
+  if(testing&&t-render>200){
+    desk.dataset.audio=JSON.stringify({state:sounds.state,rms:sounds.rms,events:sounds.records})
+    render=t
+    desk.dataset.perf=JSON.stringify({...view.stats,fps})
   }
+  requestAnimationFrame(draw)
+}
+async function boot(){
+  resize()
+  window.addEventListener('resize',resize)
+  view=new View(document.querySelector<HTMLCanvasElement>('#game')!)
+  ui=new Shell(desk,link,controls,trial||lobby)
+  controls.onGesture=()=>sounds.unlock()
+  ui.onSound=k=>sounds.play(k)
+  await view.load(step)
+  if(trial||lobby){
+    step(92,'进入考场')
+    await link.join(trial,path[1]?.toUpperCase()||'RW0426')
+  }
+  view.draw(link.frame,shot(),performance.now())
+  step(100,'考场就绪')
+  loader.hidden=true
+  desk.dataset.booted='yes'
+  last=performance.now()
+  if(testing){
+    const ctx=view.gl.getContext()
+    const info=ctx.getExtension('WEBGL_debug_renderer_info')
+    if(info)desk.dataset.gpu=String(ctx.getParameter(info.UNMASKED_RENDERER_WEBGL))
+  }
+  requestAnimationFrame(draw)
+}
+boot().catch(e=>{
+  console.error(e)
+  msg.textContent='载入失败，请刷新重试。'+String(e)
+  desk.dataset.booted='error'
 })
-room.send('sync')

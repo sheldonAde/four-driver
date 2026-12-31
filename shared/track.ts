@@ -5,7 +5,7 @@ export const smooth = (t: number) => (t=clamp(t), t*t*(3-2*t))
 export const approach = (a: number, b: number, step: number) => a + clamp(b-a,-step,step)
 export const road = {
   start: 0, bend: 80, bendEnd: 264, hill: 292,
-  stopA: 320, stopB: 336, crest: 373, down: 390, base: 480,
+  stopA: 320, stopB: 336, crest: 373, down: 390, bump: 443, base: 480,
   gateA: 489, gateB: 504, boom: 508, parkA: 555, parkB: 568, end: 582,
   width: 11.8, box: 5.8, bayX: 3.3
 } as const

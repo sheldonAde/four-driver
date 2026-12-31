@@ -14,7 +14,9 @@
     "start": "node dist/main.mjs",
     "test": "tsx --test tests/*.test.ts",
     "test:browser": "tsx tests/browser.ts",
-    "test:rooms": "tsx tests/rooms.ts"
+    "test:rooms": "tsx tests/rooms.ts",
+    "art:decode": "node art/tools/decode.mjs",
+    "package:win": "node scripts/package-windows.mjs"
   },
   "dependencies": {
     "@colyseus/core": "0.16.26",

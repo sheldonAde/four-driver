@@ -3,14 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>四个人凑不出一本驾照</title>
-  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#192f40">
+  <meta name="description" content="榕湾驾校 · 四人分管手脚，一人也能练全程。">
+  <title>四个人凑不出一本驾照 · 榕湾驾校</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
 </head>
-<body style="margin:0;background:#152f3c;color:white;font-family:Microsoft YaHei,sans-serif">
-  <main id="app" style="position:absolute;left:6vw;top:10vh">
-    <h1>四个人凑不出一本驾照</h1>
-    <p id="status">榕湾驾校 · 考场载入中</p>
-    <div id="actions"></div>
+<body>
+  <main id="desk">
+    <canvas id="game" aria-label="榕湾驾校三维考场"></canvas>
+    <canvas id="guides" width="1600" height="900" aria-hidden="true"></canvas>
+    <section id="page"></section>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="modal"></div>
+    <div id="loading">
+      <div class="boot-icon"></div>
+      <b>榕 湾 驾 校</b>
+      <progress value="5" max="100"></progress>
+      <span id="message">打开考场大门</span>
+    </div>
   </main>
   <script type="module" src="/main.ts"></script>
 </body>
