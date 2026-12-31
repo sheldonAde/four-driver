@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.blend1
+*.blend2
+*.log
+*.pid
+.local/
+reports/runs/
+.DS_Store
